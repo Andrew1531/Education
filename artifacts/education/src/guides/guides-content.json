@@ -177,8 +177,8 @@
       "title": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program (proposed rule)",
       "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
       "scope": {
-        "en": "A notice of proposed rulemaking published 17 November 2026 (RIN 1205-AC29, docket ETA-2026-0133) whose summary includes eliminating further administration of Schedule A. It is a proposal open for public comment, not a final rule, and it changes nothing while the comment period runs. It does not say what will be finalised, and it does not address any individual case.",
-        "es": "Un aviso de propuesta de reglamentación publicado el 17 de noviembre de 2026 (RIN 1205-AC29, expediente ETA-2026-0133) cuyo resumen incluye eliminar la administración del Schedule A. Es una propuesta abierta a comentarios públicos, no una norma final, y no cambia nada mientras corre el plazo de comentarios. No dice qué se aprobará finalmente ni trata ningún caso individual."
+        "en": "A notice of proposed rulemaking published 17 November 2026 (RIN 1205-AC29, docket ETA-2026-0133) whose summary includes eliminating further administration of Schedule A. The published notice gives 19 January 2027 as the deadline for comments. It is a proposal open for public comment, not a final rule, and it changes nothing while the comment period runs. It does not say what will be finalised, and it does not address any individual case.",
+        "es": "Un aviso de propuesta de reglamentación publicado el 17 de noviembre de 2026 (RIN 1205-AC29, expediente ETA-2026-0133) cuyo resumen incluye eliminar la administración del Schedule A. El aviso publicado fija el 19 de enero de 2027 como plazo para enviar comentarios. Es una propuesta abierta a comentarios públicos, no una norma final, y no cambia nada mientras corre el plazo de comentarios. No dice qué se aprobará finalmente ni trata ningún caso individual."
       }
     },
     "dol-perm-press": {
@@ -213,8 +213,8 @@
       "title": "Notice of Approval of New Credentialing Organization for Health Care Workers for Certain Immigration Purposes",
       "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-27/html/2026-05942.htm",
       "scope": {
-        "en": "A notice dated 27 March 2026 approving one additional organisation to issue certificates for registered, licensed practical and licensed vocational nurses, valid five years. It shows that the list of authorised issuers changes by notice rather than staying fixed in the regulation, which is why the current official list should be checked rather than assumed.",
-        "es": "Un aviso del 27 de marzo de 2026 que aprueba a una organización adicional para emitir certificados a personal de enfermería registrado, práctico y vocacional, válido por cinco años. Muestra que la lista de emisores autorizados cambia mediante avisos en vez de quedar fija en el reglamento, por lo que conviene consultar la lista oficial vigente en lugar de suponerla."
+        "en": "A notice dated 27 March 2026 approving The Evaluation Company to issue certificates for registered, licensed practical and licensed vocational nurses, for five years ending 27 March 2031. It shows that the list of authorised issuers changes by notice rather than staying fixed in the regulation. An approval is not an endorsement, and it says nothing about price or quality.",
+        "es": "Un aviso del 27 de marzo de 2026 que aprueba a The Evaluation Company para emitir certificados a personal de enfermería registrado, práctico y vocacional, por cinco años hasta el 27 de marzo de 2031. Muestra que la lista de emisores autorizados cambia mediante avisos en vez de quedar fija en el reglamento. Una aprobación no es una recomendación y no dice nada sobre precio ni calidad."
       }
     },
     "trumerit-visascreen": {
@@ -222,8 +222,8 @@
       "title": "VisaScreen: Visa Credentials Assessment",
       "url": "https://www.trumerit.org/services/certification/visascreen-visa-credentials-assessment/",
       "scope": {
-        "en": "The provider’s own description of its screening service: the occupations it covers, the education comparability, licence validation and English requirements it applies, and the exam requirement for registered nurses. It describes one commercial provider’s process and prices, not a universal rule, and the provider does not decide visa eligibility.",
-        "es": "La descripción del propio proveedor sobre su servicio de evaluación: las ocupaciones que cubre, la comparabilidad educativa, la validación de licencias y los requisitos de inglés que aplica, y el requisito de examen para personal de enfermería registrado. Describe el proceso y los precios de un proveedor comercial, no una regla universal, y el proveedor no decide la elegibilidad para la visa."
+        "en": "The provider's own description of its screening service: the occupations it covers, the education comparability, licence validation and English requirements it applies, and the exam requirement for registered nurses. It states that its English score requirements changed for exams taken after 12 May 2026. It describes one commercial provider's process and prices, not a universal rule, and the provider does not decide visa eligibility.",
+        "es": "La descripción del propio proveedor sobre su servicio de evaluación: las ocupaciones que cubre, la comparabilidad educativa, la validación de licencias y los requisitos de inglés que aplica, y el requisito de examen para personal de enfermería registrado. Indica que sus puntajes mínimos de inglés cambiaron para exámenes presentados después del 12 de mayo de 2026. Describe el proceso y los precios de un proveedor comercial, no una regla universal, y el proveedor no decide la elegibilidad para la visa."
       }
     },
     "trumerit-newname": {
@@ -233,6 +233,33 @@
       "scope": {
         "en": "The organisation’s own announcement that it changed its name from CGFNS International to TruMerit, rolled out through the first half of 2025. Useful only to confirm that the two names refer to one organisation; it does not change any legal requirement, and federal regulations still use the former name.",
         "es": "El anuncio de la propia organización sobre su cambio de nombre de CGFNS International a TruMerit, implementado durante la primera mitad de 2025. Sirve solo para confirmar que ambos nombres se refieren a una misma organización; no cambia ningún requisito legal, y los reglamentos federales siguen usando el nombre anterior."
+      }
+    },
+    "uscis-iee-2024": {
+      "publisher": "U.S. Citizenship and Immigration Services (Federal Register notice)",
+      "title": "Notice of Approval of New Credentialing Organization for Health Care Workers (International Education Evaluations, LLC)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-25/html/2024-24213.htm",
+      "scope": {
+        "en": "A notice announcing that on 25 October 2024 USCIS approved International Education Evaluations, LLC to issue certificates and certified statements for registered, licensed practical and licensed vocational nurses. The notice gives no end date and says approvals are subject to periodic review. An approval is not an endorsement.",
+        "es": "Un aviso que anuncia que el 25 de octubre de 2024 USCIS aprobó a International Education Evaluations, LLC para emitir certificados y declaraciones certificadas a personal de enfermería registrado, práctico y vocacional. El aviso no fija fecha de fin e indica que las aprobaciones están sujetas a revisión periódica. Una aprobación no es una recomendación."
+      }
+    },
+    "uscis-jsa-2021": {
+      "publisher": "U.S. Citizenship and Immigration Services (Federal Register notice)",
+      "title": "Notice of Approval of New Credentialing Organization for Health Care Workers (Josef Silny & Associates, Inc.)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2021-07-29/pdf/2021-16181.pdf",
+      "scope": {
+        "en": "A notice announcing that on 22 July 2021 USCIS approved Josef Silny & Associates, Inc. to issue certificates for foreign nurses. It is one of the approvals made by notice after the regulation was written. An approval is not an endorsement.",
+        "es": "Un aviso que anuncia que el 22 de julio de 2021 USCIS aprobó a Josef Silny & Associates, Inc. para emitir certificados a personal de enfermería extranjero. Es una de las aprobaciones hechas por aviso después de redactarse el reglamento. Una aprobación no es una recomendación."
+      }
+    },
+    "uscis-hcw-page": {
+      "publisher": "U.S. Citizenship and Immigration Services",
+      "title": "Health Care Worker Certification",
+      "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/health-care-worker-certification",
+      "scope": {
+        "en": "The agency's own page on the certificate requirement. When read on 18 December 2026 it named four organisations (CGFNS, NBCOT, FCCPT and Josef Silny & Associates), showed no last-updated date, and did not list two nurse credentialing organisations approved by later Federal Register notices. Read it together with the notices rather than on its own.",
+        "es": "La página de la propia agencia sobre el requisito de certificado. Al consultarla el 18 de diciembre de 2026 nombraba cuatro organizaciones (CGFNS, NBCOT, FCCPT y Josef Silny & Associates), no mostraba fecha de actualización y no incluía dos organizaciones para enfermería aprobadas en avisos posteriores del Federal Register. Léala junto con los avisos y no por sí sola."
       }
     }
   },
@@ -2372,7 +2399,7 @@
     {
       "slug": "schedule-a-nurses-proposed-change",
       "topic": "immigration",
-      "updated": "2026-11-25",
+      "updated": "2026-12-18",
       "sources": [
         "dol-perm-nprm",
         "dol-perm-press",
@@ -2420,7 +2447,7 @@
             "id": "nothing-has-changed",
             "heading": "What has not changed",
             "paragraphs": [
-              "This is a proposal. In the document’s own words it is a notice of proposed rulemaking, which is the stage at which an agency publishes what it intends to do and invites the public to respond. It is not a final rule, it has no effective date, and the existing Schedule A regulation remains in force while the comment period runs.",
+              "This is a proposal. In the document’s own words it is a notice of proposed rulemaking, which is the stage at which an agency publishes what it intends to do and invites the public to respond. It is not a final rule, it has no effective date, and the existing Schedule A regulation remains in force while the comment period runs. That was still the position when this guide was last reviewed in December 2026.",
               "A proposal may be finalised as published, finalised with changes, or not finalised at all. Nobody, including this guide, can tell you which of those will happen. Be careful with anyone who presents the outcome as settled in either direction, whether that is a recruiter assuring you nothing will change or a service urging you to pay quickly before a door closes.",
               "If someone is making a decision for you sound urgent because of this proposal, ask them to show you the document and point to the sentence they are relying on."
             ],
@@ -2433,7 +2460,7 @@
             "heading": "How the public comment process works",
             "paragraphs": [
               "Proposed rules carry a comment period during which anyone may write to the agency, including people who would be affected and who do not live in the United States. Comments are part of the public record and the agency must consider them.",
-              "The proposal states that comments are due sixty days after publication in the Federal Register, and the department’s announcement repeats that. The published copy carries a placeholder rather than a printed calendar date, so rather than quote a date that might be wrong, check the docket itself. Comments go through the federal rulemaking portal at regulations.gov under docket number ETA-2026-0133. The proposal also carries RIN 1205-AC29.",
+              "The proposal was published in the Federal Register on 17 November 2026, and the published notice gives 19 January 2027 as the deadline for comments. Agencies sometimes extend or reopen a comment period, so confirm the date on the docket before you rely on it. Comments go through the federal rulemaking portal at regulations.gov under docket number ETA-2026-0133. The proposal also carries RIN 1205-AC29.",
               "A comment is most useful when it is specific and factual: who you are, what you do, and what concrete effect the change would have. Form letters carry little weight. Nothing here is advice about whether to comment or what to say."
             ],
             "sourceRefs": [
@@ -2443,7 +2470,7 @@
             "checklistTitle": "If you want to read or comment on the proposal",
             "checklist": [
               "Search regulations.gov for docket ETA-2026-0133",
-              "Read the DATES section at the top for the exact closing date",
+              "Confirm on the docket that the 19 January 2027 closing date has not changed",
               "Read the Schedule A discussion rather than relying on a summary",
               "Write from your own situation and experience if you comment",
               "Keep a copy of what you submit"
@@ -2509,7 +2536,7 @@
             "id": "nothing-has-changed",
             "heading": "Qué no ha cambiado",
             "paragraphs": [
-              "Esto es una propuesta. En las palabras del propio documento es un aviso de propuesta de reglamentación, la etapa en la que una agencia publica lo que pretende hacer e invita al público a responder. No es una norma final, no tiene fecha de entrada en vigor, y el reglamento actual del Schedule A sigue vigente mientras corre el plazo de comentarios.",
+              "Esto es una propuesta. En las palabras del propio documento es un aviso de propuesta de reglamentación, la etapa en la que una agencia publica lo que pretende hacer e invita al público a responder. No es una norma final, no tiene fecha de entrada en vigor, y el reglamento actual del Schedule A sigue vigente mientras corre el plazo de comentarios. Esa seguía siendo la situación cuando se revisó esta guía en diciembre de 2026.",
               "Una propuesta puede aprobarse tal cual, aprobarse con cambios o no aprobarse nunca. Nadie, y esta guía tampoco, puede decirle cuál de esas cosas ocurrirá. Tenga cuidado con quien presente el resultado como decidido en cualquier dirección, sea un reclutador que le asegura que nada cambiará o un servicio que lo apura a pagar antes de que se cierre una puerta.",
               "Si alguien le presenta una decisión como urgente por esta propuesta, pídale que le muestre el documento y le señale la frase en la que se apoya."
             ],
@@ -2522,7 +2549,7 @@
             "heading": "Cómo funciona el proceso de comentarios públicos",
             "paragraphs": [
               "Las normas propuestas tienen un plazo de comentarios durante el cual cualquier persona puede escribir a la agencia, incluidas las personas afectadas que no viven en Estados Unidos. Los comentarios forman parte del registro público y la agencia debe considerarlos.",
-              "La propuesta indica que los comentarios vencen sesenta días después de la publicación en el Federal Register, y el anuncio del departamento lo repite. La copia publicada lleva un marcador de posición en lugar de una fecha impresa, así que, en vez de citar una fecha que podría estar equivocada, consulte el expediente. Los comentarios se envían por el portal federal regulations.gov bajo el número de expediente ETA-2026-0133. La propuesta también lleva el RIN 1205-AC29.",
+              "La propuesta se publicó en el Federal Register el 17 de noviembre de 2026, y el aviso publicado fija el 19 de enero de 2027 como plazo para enviar comentarios. A veces las agencias amplían o reabren un plazo de comentarios, así que confirme la fecha en el expediente antes de basarse en ella. Los comentarios se envían por el portal federal regulations.gov bajo el número de expediente ETA-2026-0133. La propuesta también lleva el RIN 1205-AC29.",
               "Un comentario resulta más útil cuando es concreto y factual: quién es usted, a qué se dedica y qué efecto concreto tendría el cambio. Las cartas modelo tienen poco peso. Nada de lo aquí escrito es una recomendación sobre si comentar ni sobre qué decir."
             ],
             "sourceRefs": [
@@ -2532,7 +2559,7 @@
             "checklistTitle": "Si quiere leer la propuesta o comentar",
             "checklist": [
               "Busque en regulations.gov el expediente ETA-2026-0133",
-              "Lea la sección DATES al inicio para ver la fecha exacta de cierre",
+              "Confirme en el expediente que la fecha de cierre del 19 de enero de 2027 no haya cambiado",
               "Lea la discusión sobre el Schedule A en vez de fiarse de un resumen",
               "Si comenta, escriba desde su propia situación y experiencia",
               "Guarde una copia de lo que envíe"
@@ -2565,7 +2592,7 @@
     {
       "slug": "visascreen-certificate-explained",
       "topic": "immigration",
-      "updated": "2026-11-25",
+      "updated": "2026-12-18",
       "sources": [
         "cfr-212-15",
         "trumerit-visascreen",
@@ -2602,7 +2629,7 @@
             "paragraphs": [
               "Before issuing a certificate the organisation must verify that your education, training, licence and experience are comparable with what is required of an American health care worker of the same type, that they are authentic, and that any licence is unencumbered. It must also verify that you passed either a recognised predictor test or the licensing examination for your occupation.",
               "English proficiency is part of it. The regulation requires a passing score on a listed English examination, with published score tables. There are exemptions, including for graduates of institutions in Australia, Canada other than Quebec, Ireland, New Zealand, the United Kingdom and the United States. There is also a streamlined review, without education comparability review or English testing, for graduates of programmes accredited by certain named bodies.",
-              "One provider adds its own operational rules on top of the regulation: that transcripts come directly from each institution, that licence validations be dated within the last three years, that at-home versions of English examinations are not accepted, and, for registered nurses, a pass on either its own qualifying examination or the NCLEX-RN. It also notes that testing requirements for English were updated during 2026. Rules like these belong to the provider, so read the current page of whichever provider you use."
+              "One provider adds its own operational rules on top of the regulation: that transcripts come directly from each institution, that licence validations be dated within the last three years, that at-home versions of English examinations are not accepted, and, for registered nurses, a pass on either its own Nurse Qualifying Exam or the NCLEX-RN. It also says that its minimum English scores changed for exams taken after 12 May 2026, while earlier exams are assessed under the previous scores. Rules like these belong to the provider, so read the current page of whichever provider you use."
             ],
             "sourceRefs": [
               "cfr-212-15",
@@ -2657,7 +2684,7 @@
             "paragraphs": [
               "Antes de emitir un certificado, la organización debe verificar que su educación, formación, licencia y experiencia sean comparables con lo que se exige a un trabajador sanitario estadounidense del mismo tipo, que sean auténticas y que cualquier licencia esté libre de restricciones. También debe verificar que usted aprobó una prueba predictiva reconocida o el examen de licencia de su ocupación.",
               "El dominio del inglés forma parte de ello. El reglamento exige una calificación aprobatoria en un examen de inglés de los enumerados, con tablas de puntajes publicadas. Hay exenciones, entre ellas para quienes se graduaron de instituciones en Australia, Canadá salvo Quebec, Irlanda, Nueva Zelanda, el Reino Unido y Estados Unidos. Existe además una revisión simplificada, sin comparación educativa ni examen de inglés, para quienes egresaron de programas acreditados por ciertos organismos nombrados.",
-              "Un proveedor añade sus propias reglas operativas sobre el reglamento: que los certificados de notas lleguen directamente de cada institución, que las validaciones de licencia tengan fecha de los últimos tres años, que no se acepten las versiones domiciliarias de los exámenes de inglés y, para enfermería registrada, la aprobación de su propio examen de cualificación o del NCLEX-RN. También señala que los requisitos de examen de inglés se actualizaron durante 2026. Reglas así pertenecen al proveedor, de modo que lea la página vigente del proveedor que use."
+              "Un proveedor añade sus propias reglas operativas sobre el reglamento: que los certificados de notas lleguen directamente de cada institución, que las validaciones de licencia tengan fecha de los últimos tres años, que no se acepten las versiones domiciliarias de los exámenes de inglés y, para enfermería registrada, la aprobación de su propio Nurse Qualifying Exam o del NCLEX-RN. También indica que sus puntajes mínimos de inglés cambiaron para exámenes presentados después del 12 de mayo de 2026, mientras que los exámenes anteriores se evalúan con los puntajes previos. Reglas así pertenecen al proveedor, de modo que lea la página vigente del proveedor que use."
             ],
             "sourceRefs": [
               "cfr-212-15",
@@ -2689,12 +2716,15 @@
     {
       "slug": "who-can-issue-health-care-worker-certificate",
       "topic": "immigration",
-      "updated": "2026-11-25",
+      "updated": "2026-12-18",
       "sources": [
         "cfr-212-15",
         "uscis-evaluation-company",
         "trumerit-newname",
-        "trumerit-visascreen"
+        "trumerit-visascreen",
+        "uscis-jsa-2021",
+        "uscis-iee-2024",
+        "uscis-hcw-page"
       ],
       "related": [
         "schedule-a-nurses-proposed-change",
@@ -2724,12 +2754,15 @@
             "heading": "The list changes by federal notice",
             "paragraphs": [
               "The regulation is not the whole list. It provides for additional organisations to be authorised through notices published in the Federal Register, which means the set of valid issuers today may be larger than the three written into the text.",
-              "A recent example shows how this works. On 27 March 2026 immigration authorities published a notice approving one further organisation to issue certificates for registered, licensed practical and licensed vocational nurses, with an authorisation valid for five years.",
-              "The practical consequence is that you cannot settle this question by reading the regulation alone, and you certainly cannot settle it by reading a recruiter’s website. Authorisations are time limited and can be added. Check the current official list before you pay anyone."
+              "Recent notices show how this works. Federal Register notices record nurse credentialing approvals for Josef Silny & Associates in July 2021, International Education Evaluations in October 2024, and The Evaluation Company on 27 March 2026, the last for five years ending 27 March 2031. An approval is not an endorsement of any of them, and it says nothing about price or speed.",
+              "The practical consequence is that you cannot settle this question by reading the regulation alone, and you certainly cannot settle it by reading a recruiter’s website. Even the immigration agency’s own page may lag behind: when checked on 18 December 2026 it named four organisations and did not list the 2024 and 2026 approvals. Authorisations can be time limited and can be added, so check both the agency’s page and the Federal Register before you pay anyone."
             ],
             "sourceRefs": [
               "cfr-212-15",
-              "uscis-evaluation-company"
+              "uscis-jsa-2021",
+              "uscis-iee-2024",
+              "uscis-evaluation-company",
+              "uscis-hcw-page"
             ]
           },
           {
@@ -2754,7 +2787,7 @@
             "checklistTitle": "Before you send money or documents",
             "checklist": [
               "Confirm your occupation is one that requires a certificate at all.",
-              "Find the current official list of authorised organisations for that occupation.",
+              "Check the agency’s list and recent Federal Register notices for organisations authorised for that occupation.",
               "Confirm the organisation you were told to use appears on it, under whichever name.",
               "Check whether its authorisation has an expiry date.",
               "Go to the organisation’s own website directly rather than through a link you were sent.",
@@ -2788,12 +2821,15 @@
             "heading": "La lista cambia por aviso federal",
             "paragraphs": [
               "El reglamento no es toda la lista. Prevé que se autoricen organizaciones adicionales mediante avisos publicados en el Federal Register, lo que significa que el conjunto de emisores válidos hoy puede ser mayor que las tres escritas en el texto.",
-              "Un ejemplo reciente muestra cómo funciona. El 27 de marzo de 2026 las autoridades migratorias publicaron un aviso que aprobó a una organización más para emitir certificados a personal de enfermería registrado, práctico y vocacional, con una autorización válida por cinco años.",
-              "La consecuencia práctica es que usted no puede resolver esta cuestión leyendo solo el reglamento, y desde luego no puede resolverla leyendo el sitio web de un reclutador. Las autorizaciones tienen plazo y pueden añadirse otras. Consulte la lista oficial vigente antes de pagarle a nadie."
+              "Avisos recientes muestran cómo funciona. Los avisos del Federal Register registran aprobaciones para enfermería de Josef Silny & Associates en julio de 2021, de International Education Evaluations en octubre de 2024 y de The Evaluation Company el 27 de marzo de 2026, esta última por cinco años hasta el 27 de marzo de 2031. Una aprobación no es una recomendación de ninguna de ellas y no dice nada sobre precio ni rapidez.",
+              "La consecuencia práctica es que usted no puede resolver esta cuestión leyendo solo el reglamento, y desde luego no puede resolverla leyendo el sitio web de un reclutador. Incluso la página de la propia agencia migratoria puede ir atrasada: al consultarla el 18 de diciembre de 2026 nombraba cuatro organizaciones y no incluía las aprobaciones de 2024 y 2026. Las autorizaciones pueden tener plazo y pueden añadirse otras, así que consulte tanto la página de la agencia como el Federal Register antes de pagarle a nadie."
             ],
             "sourceRefs": [
               "cfr-212-15",
-              "uscis-evaluation-company"
+              "uscis-jsa-2021",
+              "uscis-iee-2024",
+              "uscis-evaluation-company",
+              "uscis-hcw-page"
             ]
           },
           {
@@ -2818,7 +2854,7 @@
             "checklistTitle": "Antes de enviar dinero o documentos",
             "checklist": [
               "Confirme que su ocupación es de las que requieren certificado.",
-              "Busque la lista oficial vigente de organizaciones autorizadas para esa ocupación.",
+              "Revise la lista de la agencia y los avisos recientes del Federal Register para ver qué organizaciones están autorizadas para esa ocupación.",
               "Confirme que la organización que le indicaron figura en ella, bajo el nombre que sea.",
               "Revise si su autorización tiene fecha de vencimiento.",
               "Entre al sitio web de la organización directamente, no por un enlace que le enviaron.",
