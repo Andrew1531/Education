@@ -171,6 +171,96 @@
         "en": "One state’s instructions for teachers educated outside the United States: the department evaluates foreign credentials itself for New York certification, and lists the original documents, notarised English translations and year-by-year transcripts it requires. It is included as a single worked example of a process that differs in every state, and its own page carries a last-updated date years in the past, so confirm current rules with the state you want to teach in.",
         "es": "Instrucciones de un solo estado para docentes con estudios fuera de Estados Unidos: el departamento evalúa por sí mismo las credenciales extranjeras para la certificación de Nueva York y enumera los documentos originales, las traducciones al inglés notarizadas y los certificados de cada año de estudio que exige. Se incluye como un ejemplo concreto de un proceso que cambia en cada estado, y la propia página indica una fecha de actualización de hace años, así que confirme las reglas vigentes con el estado donde quiera enseñar."
       }
+    },
+    "dol-perm-nprm": {
+      "publisher": "U.S. Department of Labor, Employment and Training Administration",
+      "title": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program (proposed rule)",
+      "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
+      "scope": {
+        "en": "A notice of proposed rulemaking published 17 November 2026 (RIN 1205-AC29, docket ETA-2026-0133) whose summary includes eliminating further administration of Schedule A. The published notice gives 19 January 2027 as the deadline for comments. It is a proposal open for public comment, not a final rule, and it changes nothing while the comment period runs. It does not say what will be finalised, and it does not address any individual case.",
+        "es": "Un aviso de propuesta de reglamentación publicado el 17 de noviembre de 2026 (RIN 1205-AC29, expediente ETA-2026-0133) cuyo resumen incluye eliminar la administración del Schedule A. El aviso publicado fija el 19 de enero de 2027 como plazo para enviar comentarios. Es una propuesta abierta a comentarios públicos, no una norma final, y no cambia nada mientras corre el plazo de comentarios. No dice qué se aprobará finalmente ni trata ningún caso individual."
+      }
+    },
+    "dol-perm-press": {
+      "publisher": "U.S. Department of Labor",
+      "title": "US Department of Labor proposes to modernize permanent labor certification recruitment",
+      "url": "https://www.dol.gov/newsroom/releases/eta/eta20261116",
+      "scope": {
+        "en": "The department’s own announcement of the proposed rule, dated 16 November 2026. It states that employers recruiting for physical therapists, nurses and workers with exceptional abilities would be required to consider qualified U.S. workers, and that comments are due 60 days after Federal Register publication. A press release summarises a proposal; it is not the regulation and not a decision.",
+        "es": "El anuncio del propio departamento sobre la norma propuesta, del 16 de noviembre de 2026. Indica que los empleadores que recluten fisioterapeutas, personal de enfermería y personas con habilidades excepcionales tendrían que considerar a trabajadores estadounidenses calificados, y que los comentarios vencen 60 días después de la publicación en el Federal Register. Un comunicado resume una propuesta; no es la norma ni una decisión."
+      }
+    },
+    "cfr-656-5": {
+      "publisher": "Legal Information Institute, Cornell Law School (20 CFR 656.5)",
+      "title": "20 CFR 656.5 — Schedule A",
+      "url": "https://www.law.cornell.edu/cfr/text/20/656.5",
+      "scope": {
+        "en": "The current text of the Schedule A regulation, listing professional nurses and physical therapists in Group I and setting out the three alternative ways a nurse qualifies. This is a mirror of the Code of Federal Regulations and carried no amendment date when read, so check the eCFR for the latest version before relying on it.",
+        "es": "El texto vigente del reglamento del Schedule A, que incluye al personal de enfermería profesional y a los fisioterapeutas en el Grupo I y expone las tres vías alternativas por las que califica una enfermera. Es una copia del Código de Reglamentos Federales y no mostraba fecha de modificación al consultarla, así que revise el eCFR para la versión más reciente."
+      }
+    },
+    "cfr-212-15": {
+      "publisher": "Electronic Code of Federal Regulations (8 CFR 212.15)",
+      "title": "8 CFR 212.15 — Certificates for foreign health care workers",
+      "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-212/section-212.15",
+      "scope": {
+        "en": "The regulation that requires a certificate for seven health care occupations, names the organisations authorised to issue them, sets out what must be verified, and states that a certificate does not constitute professional authorisation to practise. The eCFR describes itself as authoritative but unofficial. It governs admissibility only and decides nothing about licensing or employment.",
+        "es": "El reglamento que exige un certificado para siete ocupaciones sanitarias, nombra a las organizaciones autorizadas a emitirlos, expone qué debe verificarse e indica que un certificado no constituye autorización profesional para ejercer. El eCFR se describe como autorizado pero no oficial. Rige solo la admisibilidad y no decide nada sobre licencias ni empleo."
+      }
+    },
+    "uscis-evaluation-company": {
+      "publisher": "U.S. Citizenship and Immigration Services (Federal Register notice)",
+      "title": "Notice of Approval of New Credentialing Organization for Health Care Workers for Certain Immigration Purposes",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-27/html/2026-05942.htm",
+      "scope": {
+        "en": "A notice dated 27 March 2026 approving The Evaluation Company to issue certificates for registered, licensed practical and licensed vocational nurses, for five years ending 27 March 2031. It shows that the list of authorised issuers changes by notice rather than staying fixed in the regulation. An approval is not an endorsement, and it says nothing about price or quality.",
+        "es": "Un aviso del 27 de marzo de 2026 que aprueba a The Evaluation Company para emitir certificados a personal de enfermería registrado, práctico y vocacional, por cinco años hasta el 27 de marzo de 2031. Muestra que la lista de emisores autorizados cambia mediante avisos en vez de quedar fija en el reglamento. Una aprobación no es una recomendación y no dice nada sobre precio ni calidad."
+      }
+    },
+    "trumerit-visascreen": {
+      "publisher": "TruMerit (formerly CGFNS International)",
+      "title": "VisaScreen: Visa Credentials Assessment",
+      "url": "https://www.trumerit.org/services/certification/visascreen-visa-credentials-assessment/",
+      "scope": {
+        "en": "The provider's own description of its screening service: the occupations it covers, the education comparability, licence validation and English requirements it applies, and the exam requirement for registered nurses. It states that its English score requirements changed for exams taken after 12 May 2026. It describes one commercial provider's process and prices, not a universal rule, and the provider does not decide visa eligibility.",
+        "es": "La descripción del propio proveedor sobre su servicio de evaluación: las ocupaciones que cubre, la comparabilidad educativa, la validación de licencias y los requisitos de inglés que aplica, y el requisito de examen para personal de enfermería registrado. Indica que sus puntajes mínimos de inglés cambiaron para exámenes presentados después del 12 de mayo de 2026. Describe el proceso y los precios de un proveedor comercial, no una regla universal, y el proveedor no decide la elegibilidad para la visa."
+      }
+    },
+    "trumerit-newname": {
+      "publisher": "TruMerit (formerly CGFNS International)",
+      "title": "Our New Name",
+      "url": "https://www.trumerit.org/newname/",
+      "scope": {
+        "en": "The organisation’s own announcement that it changed its name from CGFNS International to TruMerit, rolled out through the first half of 2025. Useful only to confirm that the two names refer to one organisation; it does not change any legal requirement, and federal regulations still use the former name.",
+        "es": "El anuncio de la propia organización sobre su cambio de nombre de CGFNS International a TruMerit, implementado durante la primera mitad de 2025. Sirve solo para confirmar que ambos nombres se refieren a una misma organización; no cambia ningún requisito legal, y los reglamentos federales siguen usando el nombre anterior."
+      }
+    },
+    "uscis-iee-2024": {
+      "publisher": "U.S. Citizenship and Immigration Services (Federal Register notice)",
+      "title": "Notice of Approval of New Credentialing Organization for Health Care Workers (International Education Evaluations, LLC)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-25/html/2024-24213.htm",
+      "scope": {
+        "en": "A notice announcing that on 25 October 2024 USCIS approved International Education Evaluations, LLC to issue certificates and certified statements for registered, licensed practical and licensed vocational nurses. The notice gives no end date and says approvals are subject to periodic review. An approval is not an endorsement.",
+        "es": "Un aviso que anuncia que el 25 de octubre de 2024 USCIS aprobó a International Education Evaluations, LLC para emitir certificados y declaraciones certificadas a personal de enfermería registrado, práctico y vocacional. El aviso no fija fecha de fin e indica que las aprobaciones están sujetas a revisión periódica. Una aprobación no es una recomendación."
+      }
+    },
+    "uscis-jsa-2021": {
+      "publisher": "U.S. Citizenship and Immigration Services (Federal Register notice)",
+      "title": "Notice of Approval of New Credentialing Organization for Health Care Workers (Josef Silny & Associates, Inc.)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2021-07-29/pdf/2021-16181.pdf",
+      "scope": {
+        "en": "A notice announcing that on 22 July 2021 USCIS approved Josef Silny & Associates, Inc. to issue certificates for foreign nurses. It is one of the approvals made by notice after the regulation was written. An approval is not an endorsement.",
+        "es": "Un aviso que anuncia que el 22 de julio de 2021 USCIS aprobó a Josef Silny & Associates, Inc. para emitir certificados a personal de enfermería extranjero. Es una de las aprobaciones hechas por aviso después de redactarse el reglamento. Una aprobación no es una recomendación."
+      }
+    },
+    "uscis-hcw-page": {
+      "publisher": "U.S. Citizenship and Immigration Services",
+      "title": "Health Care Worker Certification",
+      "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/health-care-worker-certification",
+      "scope": {
+        "en": "The agency's own page on the certificate requirement. When read on 18 December 2026 it named four organisations (CGFNS, NBCOT, FCCPT and Josef Silny & Associates), showed no last-updated date, and did not list two nurse credentialing organisations approved by later Federal Register notices. Read it together with the notices rather than on its own.",
+        "es": "La página de la propia agencia sobre el requisito de certificado. Al consultarla el 18 de diciembre de 2026 nombraba cuatro organizaciones (CGFNS, NBCOT, FCCPT y Josef Silny & Associates), no mostraba fecha de actualización y no incluía dos organizaciones para enfermería aprobadas en avisos posteriores del Federal Register. Léala junto con los avisos y no por sí sola."
+      }
     }
   },
   "guides": [
@@ -2305,6 +2395,475 @@
           }
         ]
       }
+    },
+    {
+      "slug": "schedule-a-nurses-proposed-change",
+      "topic": "immigration",
+      "updated": "2026-12-18",
+      "sources": [
+        "dol-perm-nprm",
+        "dol-perm-press",
+        "cfr-656-5",
+        "ed-recognition"
+      ],
+      "related": [
+        "visascreen-certificate-explained",
+        "nursing-license-united-states-foreign-degree",
+        "credential-evaluation-for-us-jobs"
+      ],
+      "en": {
+        "title": "The Proposed End of Schedule A: What Nurses Being Recruited to the U.S. Should Know",
+        "seoTitle": "Schedule A for Nurses: What Is Being Proposed | VerifED Global",
+        "description": "The U.S. Labor Department has proposed eliminating Schedule A, the fast track used to sponsor foreign nurses. What it would change, and what has not changed yet.",
+        "summary": "On 17 November 2026 the Labor Department proposed eliminating Schedule A, the route that lets employers sponsor nurses and physical therapists without a full labour market test. It is a proposal, open for comment. Nothing has changed yet.",
+        "readTime": "7 min read",
+        "sections": [
+          {
+            "id": "what-was-proposed",
+            "heading": "What was proposed, and when",
+            "paragraphs": [
+              "On 17 November 2026 the Department of Labor published a notice of proposed rulemaking titled \"Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program\". Its summary includes eliminating further administration of Schedule A, which the department describes as exempting certain job opportunities from the statutorily required labour market test.",
+              "The department’s own announcement, issued the day before, says that employers recruiting for physical therapists, nurses and workers with exceptional abilities in the sciences or arts would be required to consider qualified U.S. workers. That is the change in plain terms: the shortcut would go, and the full process would apply.",
+              "The department explains its reasoning in the proposal. It asked the public in 2023 for a workable method of deciding which occupations belong on the list, received over two thousand comments, and concluded that no reliable, objective and transparent methodology emerged. Rather than keep a list it cannot maintain, it proposes to eliminate it."
+            ],
+            "sourceRefs": [
+              "dol-perm-nprm",
+              "dol-perm-press"
+            ]
+          },
+          {
+            "id": "what-schedule-a-does-today",
+            "heading": "What Schedule A does today",
+            "paragraphs": [
+              "Schedule A is a short list of occupations in the labour regulations for which the Department of Labor has already determined that there are not enough U.S. workers available. Professional nurses and physical therapists are in Group I. The practical effect is that an employer sponsoring someone in those occupations skips the individual labour market test, which saves considerable time.",
+              "Under the regulation as it stands, a nurse qualifies through any one of three alternatives, not all three: holding a certificate from the Commission on Graduates of Foreign Nursing Schools, holding a permanent, full and unrestricted licence to practise professional nursing in the state of intended employment, or having passed the NCLEX-RN. For physical therapists the test is possessing all the qualifications necessary to take the state licensing examination.",
+              "If you are being recruited, it is worth knowing which of those three routes your prospective employer is relying on, because they are not interchangeable and they take different amounts of time to achieve."
+            ],
+            "sourceRefs": [
+              "cfr-656-5"
+            ]
+          },
+          {
+            "id": "nothing-has-changed",
+            "heading": "What has not changed",
+            "paragraphs": [
+              "This is a proposal. In the document’s own words it is a notice of proposed rulemaking, which is the stage at which an agency publishes what it intends to do and invites the public to respond. It is not a final rule, it has no effective date, and the existing Schedule A regulation remains in force while the comment period runs. That was still the position when this guide was last reviewed in December 2026.",
+              "A proposal may be finalised as published, finalised with changes, or not finalised at all. Nobody, including this guide, can tell you which of those will happen. Be careful with anyone who presents the outcome as settled in either direction, whether that is a recruiter assuring you nothing will change or a service urging you to pay quickly before a door closes.",
+              "If someone is making a decision for you sound urgent because of this proposal, ask them to show you the document and point to the sentence they are relying on."
+            ],
+            "sourceRefs": [
+              "dol-perm-nprm"
+            ]
+          },
+          {
+            "id": "how-to-comment",
+            "heading": "How the public comment process works",
+            "paragraphs": [
+              "Proposed rules carry a comment period during which anyone may write to the agency, including people who would be affected and who do not live in the United States. Comments are part of the public record and the agency must consider them.",
+              "The proposal was published in the Federal Register on 17 November 2026, and the published notice gives 19 January 2027 as the deadline for comments. Agencies sometimes extend or reopen a comment period, so confirm the date on the docket before you rely on it. Comments go through the federal rulemaking portal at regulations.gov under docket number ETA-2026-0133. The proposal also carries RIN 1205-AC29.",
+              "A comment is most useful when it is specific and factual: who you are, what you do, and what concrete effect the change would have. Form letters carry little weight. Nothing here is advice about whether to comment or what to say."
+            ],
+            "sourceRefs": [
+              "dol-perm-nprm",
+              "dol-perm-press"
+            ],
+            "checklistTitle": "If you want to read or comment on the proposal",
+            "checklist": [
+              "Search regulations.gov for docket ETA-2026-0133",
+              "Confirm on the docket that the 19 January 2027 closing date has not changed",
+              "Read the Schedule A discussion rather than relying on a summary",
+              "Write from your own situation and experience if you comment",
+              "Keep a copy of what you submit"
+            ]
+          },
+          {
+            "id": "if-being-recruited",
+            "heading": "If you are being recruited right now",
+            "paragraphs": [
+              "None of this tells you whether to sign anything. It does give you questions that a serious employer or recruiter should be able to answer in writing, and an evasive answer to any of them is itself information.",
+              "Remember also what the U.S. Department of Education states about the separate question of your qualifications: licensing is generally decided at state level, and a credential evaluation service is a private organisation whose report is evidence, not a decision."
+            ],
+            "sourceRefs": [
+              "ed-recognition"
+            ],
+            "checklistTitle": "Questions worth asking in writing",
+            "checklist": [
+              "Which route are you relying on for my case, and at what stage is it now?",
+              "Has a petition actually been filed for me, and under which category?",
+              "What happens to my case and my costs if the rules change before it is approved?",
+              "Who is my legal employer, and is that the same entity sponsoring me?",
+              "Which costs do you pay, which do I pay, and which are recoverable from me later?",
+              "What is the term of the contract, and what would I owe if I left early?",
+              "Can I have the full contract to read before I commit to anything?"
+            ]
+          }
+        ]
+      },
+      "es": {
+        "slug": "schedule-a-enfermeria-cambio-propuesto",
+        "title": "El fin propuesto del Schedule A: lo que debe saber el personal de enfermería reclutado para EE. UU.",
+        "seoTitle": "Schedule A para enfermería: qué se ha propuesto | VerifED Global",
+        "description": "El Departamento de Trabajo de EE. UU. propuso eliminar el Schedule A, la vía rápida para patrocinar enfermeras extranjeras. Qué cambiaría y qué no ha cambiado.",
+        "summary": "El 17 de noviembre de 2026 el Departamento de Trabajo propuso eliminar el Schedule A, la vía que permite patrocinar a enfermeras y fisioterapeutas sin una prueba completa del mercado laboral. Es una propuesta abierta a comentarios. Aún no ha cambiado nada.",
+        "readTime": "7 min de lectura",
+        "sections": [
+          {
+            "id": "what-was-proposed",
+            "heading": "Qué se propuso y cuándo",
+            "paragraphs": [
+              "El 17 de noviembre de 2026 el Departamento de Trabajo publicó un aviso de propuesta de reglamentación titulado \"Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program\". Su resumen incluye eliminar la administración del Schedule A, que el departamento describe como una exención que libra a ciertos puestos de la prueba del mercado laboral exigida por ley.",
+              "El anuncio del propio departamento, publicado el día anterior, indica que los empleadores que recluten fisioterapeutas, personal de enfermería y personas con habilidades excepcionales en las ciencias o las artes tendrían que considerar a trabajadores estadounidenses calificados. Ese es el cambio en términos sencillos: desaparecería el atajo y se aplicaría el proceso completo.",
+              "El departamento explica su razonamiento en la propuesta. En 2023 preguntó al público cómo decidir qué ocupaciones deben figurar en la lista, recibió más de dos mil comentarios y concluyó que no surgió ninguna metodología confiable, objetiva y transparente. En vez de mantener una lista que no puede actualizar, propone eliminarla."
+            ],
+            "sourceRefs": [
+              "dol-perm-nprm",
+              "dol-perm-press"
+            ]
+          },
+          {
+            "id": "what-schedule-a-does-today",
+            "heading": "Qué hace hoy el Schedule A",
+            "paragraphs": [
+              "El Schedule A es una lista breve de ocupaciones, dentro de los reglamentos laborales, para las que el Departamento de Trabajo ya determinó que no hay suficientes trabajadores estadounidenses disponibles. El personal de enfermería profesional y los fisioterapeutas están en el Grupo I. El efecto práctico es que un empleador que patrocina a alguien en esas ocupaciones se salta la prueba individual del mercado laboral, lo que ahorra bastante tiempo.",
+              "Según el reglamento vigente, una enfermera califica por cualquiera de tres alternativas, no por las tres: tener un certificado de la Commission on Graduates of Foreign Nursing Schools, tener una licencia permanente, completa y sin restricciones para ejercer la enfermería profesional en el estado donde se piensa trabajar, o haber aprobado el NCLEX-RN. Para los fisioterapeutas, el criterio es reunir todas las cualificaciones necesarias para presentar el examen de licencia del estado.",
+              "Si la están reclutando, conviene saber en cuál de esas tres vías se apoya su posible empleador, porque no son intercambiables y toman tiempos distintos."
+            ],
+            "sourceRefs": [
+              "cfr-656-5"
+            ]
+          },
+          {
+            "id": "nothing-has-changed",
+            "heading": "Qué no ha cambiado",
+            "paragraphs": [
+              "Esto es una propuesta. En las palabras del propio documento es un aviso de propuesta de reglamentación, la etapa en la que una agencia publica lo que pretende hacer e invita al público a responder. No es una norma final, no tiene fecha de entrada en vigor, y el reglamento actual del Schedule A sigue vigente mientras corre el plazo de comentarios. Esa seguía siendo la situación cuando se revisó esta guía en diciembre de 2026.",
+              "Una propuesta puede aprobarse tal cual, aprobarse con cambios o no aprobarse nunca. Nadie, y esta guía tampoco, puede decirle cuál de esas cosas ocurrirá. Tenga cuidado con quien presente el resultado como decidido en cualquier dirección, sea un reclutador que le asegura que nada cambiará o un servicio que lo apura a pagar antes de que se cierre una puerta.",
+              "Si alguien le presenta una decisión como urgente por esta propuesta, pídale que le muestre el documento y le señale la frase en la que se apoya."
+            ],
+            "sourceRefs": [
+              "dol-perm-nprm"
+            ]
+          },
+          {
+            "id": "how-to-comment",
+            "heading": "Cómo funciona el proceso de comentarios públicos",
+            "paragraphs": [
+              "Las normas propuestas tienen un plazo de comentarios durante el cual cualquier persona puede escribir a la agencia, incluidas las personas afectadas que no viven en Estados Unidos. Los comentarios forman parte del registro público y la agencia debe considerarlos.",
+              "La propuesta se publicó en el Federal Register el 17 de noviembre de 2026, y el aviso publicado fija el 19 de enero de 2027 como plazo para enviar comentarios. A veces las agencias amplían o reabren un plazo de comentarios, así que confirme la fecha en el expediente antes de basarse en ella. Los comentarios se envían por el portal federal regulations.gov bajo el número de expediente ETA-2026-0133. La propuesta también lleva el RIN 1205-AC29.",
+              "Un comentario resulta más útil cuando es concreto y factual: quién es usted, a qué se dedica y qué efecto concreto tendría el cambio. Las cartas modelo tienen poco peso. Nada de lo aquí escrito es una recomendación sobre si comentar ni sobre qué decir."
+            ],
+            "sourceRefs": [
+              "dol-perm-nprm",
+              "dol-perm-press"
+            ],
+            "checklistTitle": "Si quiere leer la propuesta o comentar",
+            "checklist": [
+              "Busque en regulations.gov el expediente ETA-2026-0133",
+              "Confirme en el expediente que la fecha de cierre del 19 de enero de 2027 no haya cambiado",
+              "Lea la discusión sobre el Schedule A en vez de fiarse de un resumen",
+              "Si comenta, escriba desde su propia situación y experiencia",
+              "Guarde una copia de lo que envíe"
+            ]
+          },
+          {
+            "id": "if-being-recruited",
+            "heading": "Si la están reclutando ahora mismo",
+            "paragraphs": [
+              "Nada de esto le dice si debe firmar algo. Sí le da preguntas que un empleador o reclutador serio debería poder responder por escrito, y una respuesta evasiva a cualquiera de ellas es información en sí misma.",
+              "Recuerde también lo que indica el Departamento de Educación de EE. UU. sobre la cuestión distinta de sus titulaciones: las licencias se deciden por lo general a nivel estatal, y un servicio de evaluación de credenciales es una organización privada cuyo informe es una prueba, no una decisión."
+            ],
+            "sourceRefs": [
+              "ed-recognition"
+            ],
+            "checklistTitle": "Preguntas que conviene hacer por escrito",
+            "checklist": [
+              "¿En qué vía se apoyan para mi caso y en qué etapa está ahora?",
+              "¿Ya se presentó una petición a mi nombre y bajo qué categoría?",
+              "¿Qué pasa con mi caso y con mis costos si las reglas cambian antes de la aprobación?",
+              "¿Quién es mi empleador legal y es la misma entidad que me patrocina?",
+              "¿Qué costos pagan ustedes, cuáles pago yo y cuáles me pueden cobrar después?",
+              "¿Cuál es la duración del contrato y qué debería pagar si me voy antes?",
+              "¿Puedo recibir el contrato completo para leerlo antes de comprometerme?"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "visascreen-certificate-explained",
+      "topic": "immigration",
+      "updated": "2026-12-18",
+      "sources": [
+        "cfr-212-15",
+        "trumerit-visascreen",
+        "ed-recognition"
+      ],
+      "related": [
+        "who-can-issue-health-care-worker-certificate",
+        "nursing-license-united-states-foreign-degree",
+        "credential-evaluation-for-us-jobs"
+      ],
+      "en": {
+        "title": "What a VisaScreen Certificate Actually Is, and What It Does Not Do",
+        "seoTitle": "What a VisaScreen Certificate Is | VerifED Global",
+        "description": "The health care worker certificate required by U.S. law: which occupations need one, what it verifies, how long it lasts, and why it is not permission to practise.",
+        "summary": "U.S. law makes certain health care workers inadmissible without a certificate from an authorised organisation. The regulation is explicit that the certificate does not constitute authorisation to practise.",
+        "readTime": "7 min read",
+        "sections": [
+          {
+            "id": "what-the-law-requires",
+            "heading": "What the law actually requires",
+            "paragraphs": [
+              "The requirement comes from federal immigration regulation. Under 8 CFR 212.15 a person seeking admission to perform labour in certain health care occupations is inadmissible unless they present a certificate from an authorised credentialing organisation, regardless of where they received their education or training. For nurses there is an alternative in the form of a certified statement.",
+              "VisaScreen is the brand name of one authorised provider’s service for meeting that requirement. The provider traces the obligation to section 343 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996. The requirement is in law; the particular product you buy to satisfy it is not.",
+              "The occupations named in the regulation are licensed practical nurses, licensed vocational nurses and registered nurses; occupational therapists; physical therapists; speech language pathologists and audiologists; medical technologists, also called clinical laboratory scientists; physician assistants; and medical technicians, also called clinical laboratory technicians. Physicians are excepted, as are roles not involving direct or indirect patient care."
+            ],
+            "sourceRefs": [
+              "cfr-212-15",
+              "trumerit-visascreen"
+            ]
+          },
+          {
+            "id": "what-it-reviews",
+            "heading": "What the assessment reviews",
+            "paragraphs": [
+              "Before issuing a certificate the organisation must verify that your education, training, licence and experience are comparable with what is required of an American health care worker of the same type, that they are authentic, and that any licence is unencumbered. It must also verify that you passed either a recognised predictor test or the licensing examination for your occupation.",
+              "English proficiency is part of it. The regulation requires a passing score on a listed English examination, with published score tables. There are exemptions, including for graduates of institutions in Australia, Canada other than Quebec, Ireland, New Zealand, the United Kingdom and the United States. There is also a streamlined review, without education comparability review or English testing, for graduates of programmes accredited by certain named bodies.",
+              "One provider adds its own operational rules on top of the regulation: that transcripts come directly from each institution, that licence validations be dated within the last three years, that at-home versions of English examinations are not accepted, and, for registered nurses, a pass on either its own Nurse Qualifying Exam or the NCLEX-RN. It also says that its minimum English scores changed for exams taken after 12 May 2026, while earlier exams are assessed under the previous scores. Rules like these belong to the provider, so read the current page of whichever provider you use."
+            ],
+            "sourceRefs": [
+              "cfr-212-15",
+              "trumerit-visascreen"
+            ]
+          },
+          {
+            "id": "what-it-does-not-do",
+            "heading": "What the certificate does not do",
+            "paragraphs": [
+              "The regulation says it directly: a certificate does not constitute professional authorisation to practise. It is an immigration document that addresses admissibility. It does not license you, and the state board where you intend to work still decides that question separately.",
+              "It is also not a visa and not a decision about one. Holding a certificate does not mean a petition will be approved, that a visa number will be available, or that any particular timeline applies.",
+              "The certificate must be used within five years of the date it is issued. If your process stretches out, that expiry matters, which is another reason to understand the sequence before paying for steps out of order."
+            ],
+            "sourceRefs": [
+              "cfr-212-15"
+            ],
+            "checklistTitle": "Four separate things, often confused",
+            "checklist": [
+              "Health care worker certificate: an immigration admissibility document.",
+              "Credential evaluation: a private report describing your education.",
+              "Professional licence: issued only by the state board for your field and state.",
+              "Visa or petition: decided by immigration authorities, separately from all of the above."
+            ]
+          }
+        ]
+      },
+      "es": {
+        "slug": "que-es-el-certificado-visascreen",
+        "title": "Qué es realmente un certificado VisaScreen y qué no hace",
+        "seoTitle": "Qué es el certificado VisaScreen | VerifED Global",
+        "description": "El certificado para personal sanitario que exige la ley de EE. UU.: qué ocupaciones lo necesitan, qué verifica, cuánto dura y por qué no es permiso para ejercer.",
+        "summary": "La ley de EE. UU. declara inadmisible a cierto personal sanitario sin un certificado de una organización autorizada. El reglamento es explícito: el certificado no constituye autorización para ejercer.",
+        "readTime": "7 min de lectura",
+        "sections": [
+          {
+            "id": "what-the-law-requires",
+            "heading": "Qué exige realmente la ley",
+            "paragraphs": [
+              "El requisito proviene del reglamento migratorio federal. Según el 8 CFR 212.15, una persona que busca admisión para trabajar en ciertas ocupaciones sanitarias es inadmisible a menos que presente un certificado de una organización acreditadora autorizada, sin importar dónde recibió su educación o formación. Para el personal de enfermería existe una alternativa en forma de declaración certificada.",
+              "VisaScreen es el nombre comercial del servicio de un proveedor autorizado para cumplir ese requisito. El proveedor remite la obligación a la sección 343 de la Illegal Immigration Reform and Immigrant Responsibility Act de 1996. El requisito está en la ley; el producto concreto que usted compra para cumplirlo, no.",
+              "Las ocupaciones nombradas en el reglamento son enfermería práctica licenciada, enfermería vocacional licenciada y enfermería registrada; terapia ocupacional; fisioterapia; patología del habla y audiología; tecnólogos médicos, también llamados científicos de laboratorio clínico; asistentes médicos; y técnicos médicos, también llamados técnicos de laboratorio clínico. Se exceptúa a los médicos y a los puestos que no implican atención directa ni indirecta al paciente."
+            ],
+            "sourceRefs": [
+              "cfr-212-15",
+              "trumerit-visascreen"
+            ]
+          },
+          {
+            "id": "what-it-reviews",
+            "heading": "Qué revisa la evaluación",
+            "paragraphs": [
+              "Antes de emitir un certificado, la organización debe verificar que su educación, formación, licencia y experiencia sean comparables con lo que se exige a un trabajador sanitario estadounidense del mismo tipo, que sean auténticas y que cualquier licencia esté libre de restricciones. También debe verificar que usted aprobó una prueba predictiva reconocida o el examen de licencia de su ocupación.",
+              "El dominio del inglés forma parte de ello. El reglamento exige una calificación aprobatoria en un examen de inglés de los enumerados, con tablas de puntajes publicadas. Hay exenciones, entre ellas para quienes se graduaron de instituciones en Australia, Canadá salvo Quebec, Irlanda, Nueva Zelanda, el Reino Unido y Estados Unidos. Existe además una revisión simplificada, sin comparación educativa ni examen de inglés, para quienes egresaron de programas acreditados por ciertos organismos nombrados.",
+              "Un proveedor añade sus propias reglas operativas sobre el reglamento: que los certificados de notas lleguen directamente de cada institución, que las validaciones de licencia tengan fecha de los últimos tres años, que no se acepten las versiones domiciliarias de los exámenes de inglés y, para enfermería registrada, la aprobación de su propio Nurse Qualifying Exam o del NCLEX-RN. También indica que sus puntajes mínimos de inglés cambiaron para exámenes presentados después del 12 de mayo de 2026, mientras que los exámenes anteriores se evalúan con los puntajes previos. Reglas así pertenecen al proveedor, de modo que lea la página vigente del proveedor que use."
+            ],
+            "sourceRefs": [
+              "cfr-212-15",
+              "trumerit-visascreen"
+            ]
+          },
+          {
+            "id": "what-it-does-not-do",
+            "heading": "Qué no hace el certificado",
+            "paragraphs": [
+              "El reglamento lo dice directamente: un certificado no constituye autorización profesional para ejercer. Es un documento migratorio que trata la admisibilidad. No le otorga una licencia, y la junta estatal donde usted piensa trabajar sigue decidiendo esa cuestión por separado.",
+              "Tampoco es una visa ni una decisión sobre una. Tener un certificado no significa que se aprobará una petición, que habrá un número de visa disponible ni que aplique algún plazo concreto.",
+              "El certificado debe usarse dentro de los cinco años siguientes a su fecha de emisión. Si su proceso se alarga, ese vencimiento importa, y es otra razón para entender la secuencia antes de pagar pasos en desorden."
+            ],
+            "sourceRefs": [
+              "cfr-212-15"
+            ],
+            "checklistTitle": "Cuatro cosas distintas que suelen confundirse",
+            "checklist": [
+              "Certificado para personal sanitario: un documento migratorio de admisibilidad.",
+              "Evaluación de credenciales: un informe privado que describe su formación.",
+              "Licencia profesional: la emite solo la junta estatal de su campo y su estado.",
+              "Visa o petición: la deciden las autoridades migratorias, aparte de todo lo anterior."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "who-can-issue-health-care-worker-certificate",
+      "topic": "immigration",
+      "updated": "2026-12-18",
+      "sources": [
+        "cfr-212-15",
+        "uscis-evaluation-company",
+        "trumerit-newname",
+        "trumerit-visascreen",
+        "uscis-jsa-2021",
+        "uscis-iee-2024",
+        "uscis-hcw-page"
+      ],
+      "related": [
+        "schedule-a-nurses-proposed-change",
+        "nursing-license-united-states-foreign-degree",
+        "credential-evaluation-for-us-jobs"
+      ],
+      "en": {
+        "title": "Who Can Legally Issue Your Health Care Worker Certificate",
+        "seoTitle": "Who Can Issue a Health Care Worker Certificate | VerifED Global",
+        "description": "The organisations named in U.S. regulation, how the list changes by federal notice, and why CGFNS and TruMerit are the same organisation under two names.",
+        "summary": "Only authorised organisations can issue the certificate U.S. law requires. The regulation names three, others are added by federal notice, and one of them has changed its name. Verify before you pay.",
+        "readTime": "6 min read",
+        "sections": [
+          {
+            "id": "named-in-regulation",
+            "heading": "The organisations named in the regulation",
+            "paragraphs": [
+              "The regulation itself names three. The Commission on Graduates of Foreign Nursing Schools is authorised for nurses, physical therapists, occupational therapists, speech language pathologists and audiologists, medical technologists, medical technicians and physician assistants. The National Board for Certification in Occupational Therapy is authorised for occupational therapy, and the Foreign Credentialing Commission on Physical Therapy for physical therapy, both on a pending basis described in the text.",
+              "Note that authorisation is specific to occupations. An organisation authorised for one profession is not thereby authorised for another, so the question is never simply whether a body is approved, but whether it is approved for your occupation."
+            ],
+            "sourceRefs": [
+              "cfr-212-15"
+            ]
+          },
+          {
+            "id": "list-changes",
+            "heading": "The list changes by federal notice",
+            "paragraphs": [
+              "The regulation is not the whole list. It provides for additional organisations to be authorised through notices published in the Federal Register, which means the set of valid issuers today may be larger than the three written into the text.",
+              "Recent notices show how this works. Federal Register notices record nurse credentialing approvals for Josef Silny & Associates in July 2021, International Education Evaluations in October 2024, and The Evaluation Company on 27 March 2026, the last for five years ending 27 March 2031. An approval is not an endorsement of any of them, and it says nothing about price or speed.",
+              "The practical consequence is that you cannot settle this question by reading the regulation alone, and you certainly cannot settle it by reading a recruiter’s website. Even the immigration agency’s own page may lag behind: when checked on 18 December 2026 it named four organisations and did not list the 2024 and 2026 approvals. Authorisations can be time limited and can be added, so check both the agency’s page and the Federal Register before you pay anyone."
+            ],
+            "sourceRefs": [
+              "cfr-212-15",
+              "uscis-jsa-2021",
+              "uscis-iee-2024",
+              "uscis-evaluation-company",
+              "uscis-hcw-page"
+            ]
+          },
+          {
+            "id": "same-body-two-names",
+            "heading": "Why you will see two names for one organisation",
+            "paragraphs": [
+              "A point of genuine confusion is worth stating plainly. The organisation named in the regulation as the Commission on Graduates of Foreign Nursing Schools, long known by the abbreviation CGFNS, announced that it was changing its name to TruMerit, rolled out through the first half of 2025. Its own announcement explains the change.",
+              "So CGFNS and TruMerit are one organisation. Federal regulations still use the former name, the organisation’s own website now uses the new one, and some of its portals still carry the old branding. Seeing a name you do not recognise is not by itself a warning sign here, and seeing a familiar name is not by itself reassurance.",
+              "The sound approach is the same in either case: verify the issuer against the current official list for your occupation, rather than against the name you happen to recognise."
+            ],
+            "sourceRefs": [
+              "trumerit-newname",
+              "cfr-212-15"
+            ]
+          },
+          {
+            "id": "verify",
+            "heading": "How to verify before you pay",
+            "paragraphs": [
+              "Treat this as a short verification task rather than a matter of trust. Everything below can be checked from official sources without paying anyone."
+            ],
+            "checklistTitle": "Before you send money or documents",
+            "checklist": [
+              "Confirm your occupation is one that requires a certificate at all.",
+              "Check the agency’s list and recent Federal Register notices for organisations authorised for that occupation.",
+              "Confirm the organisation you were told to use appears on it, under whichever name.",
+              "Check whether its authorisation has an expiry date.",
+              "Go to the organisation’s own website directly rather than through a link you were sent.",
+              "Confirm the fee on that official site, not in a message.",
+              "Ask any recruiter to put in writing which organisation they are using and why."
+            ]
+          }
+        ]
+      },
+      "es": {
+        "slug": "quien-puede-emitir-su-certificado-sanitario",
+        "title": "Quién puede emitir legalmente su certificado para personal sanitario",
+        "seoTitle": "Quién puede emitir el certificado sanitario | VerifED Global",
+        "description": "Las organizaciones nombradas en el reglamento de EE. UU., cómo cambia la lista por aviso federal y por qué CGFNS y TruMerit son la misma organización.",
+        "summary": "Solo organizaciones autorizadas pueden emitir el certificado que exige la ley de EE. UU. El reglamento nombra a tres, otras se añaden por aviso federal y una cambió de nombre. Verifique antes de pagar.",
+        "readTime": "6 min de lectura",
+        "sections": [
+          {
+            "id": "named-in-regulation",
+            "heading": "Las organizaciones nombradas en el reglamento",
+            "paragraphs": [
+              "El propio reglamento nombra a tres. La Commission on Graduates of Foreign Nursing Schools está autorizada para enfermería, fisioterapia, terapia ocupacional, patología del habla y audiología, tecnólogos médicos, técnicos médicos y asistentes médicos. La National Board for Certification in Occupational Therapy está autorizada para terapia ocupacional, y la Foreign Credentialing Commission on Physical Therapy para fisioterapia, ambas en la condición pendiente que describe el texto.",
+              "Tenga en cuenta que la autorización es específica por ocupación. Una organización autorizada para una profesión no queda por ello autorizada para otra, así que la pregunta nunca es solo si un organismo está aprobado, sino si lo está para su ocupación."
+            ],
+            "sourceRefs": [
+              "cfr-212-15"
+            ]
+          },
+          {
+            "id": "list-changes",
+            "heading": "La lista cambia por aviso federal",
+            "paragraphs": [
+              "El reglamento no es toda la lista. Prevé que se autoricen organizaciones adicionales mediante avisos publicados en el Federal Register, lo que significa que el conjunto de emisores válidos hoy puede ser mayor que las tres escritas en el texto.",
+              "Avisos recientes muestran cómo funciona. Los avisos del Federal Register registran aprobaciones para enfermería de Josef Silny & Associates en julio de 2021, de International Education Evaluations en octubre de 2024 y de The Evaluation Company el 27 de marzo de 2026, esta última por cinco años hasta el 27 de marzo de 2031. Una aprobación no es una recomendación de ninguna de ellas y no dice nada sobre precio ni rapidez.",
+              "La consecuencia práctica es que usted no puede resolver esta cuestión leyendo solo el reglamento, y desde luego no puede resolverla leyendo el sitio web de un reclutador. Incluso la página de la propia agencia migratoria puede ir atrasada: al consultarla el 18 de diciembre de 2026 nombraba cuatro organizaciones y no incluía las aprobaciones de 2024 y 2026. Las autorizaciones pueden tener plazo y pueden añadirse otras, así que consulte tanto la página de la agencia como el Federal Register antes de pagarle a nadie."
+            ],
+            "sourceRefs": [
+              "cfr-212-15",
+              "uscis-jsa-2021",
+              "uscis-iee-2024",
+              "uscis-evaluation-company",
+              "uscis-hcw-page"
+            ]
+          },
+          {
+            "id": "same-body-two-names",
+            "heading": "Por qué verá dos nombres para una misma organización",
+            "paragraphs": [
+              "Conviene explicar con claridad un punto que genera confusión real. La organización nombrada en el reglamento como Commission on Graduates of Foreign Nursing Schools, conocida durante mucho tiempo por la sigla CGFNS, anunció que cambiaba su nombre a TruMerit, con la transición durante la primera mitad de 2025. Su propio anuncio explica el cambio.",
+              "Así que CGFNS y TruMerit son una misma organización. Los reglamentos federales siguen usando el nombre anterior, el sitio web de la organización usa ahora el nuevo, y algunos de sus portales conservan la marca antigua. Ver un nombre que no reconoce no es por sí mismo una señal de alarma aquí, y ver un nombre familiar no es por sí mismo una garantía.",
+              "El enfoque sensato es el mismo en ambos casos: verifique al emisor contra la lista oficial vigente para su ocupación, no contra el nombre que por casualidad reconoce."
+            ],
+            "sourceRefs": [
+              "trumerit-newname",
+              "cfr-212-15"
+            ]
+          },
+          {
+            "id": "verify",
+            "heading": "Cómo verificar antes de pagar",
+            "paragraphs": [
+              "Tómelo como una breve tarea de verificación y no como una cuestión de confianza. Todo lo siguiente puede comprobarse en fuentes oficiales sin pagarle a nadie."
+            ],
+            "checklistTitle": "Antes de enviar dinero o documentos",
+            "checklist": [
+              "Confirme que su ocupación es de las que requieren certificado.",
+              "Revise la lista de la agencia y los avisos recientes del Federal Register para ver qué organizaciones están autorizadas para esa ocupación.",
+              "Confirme que la organización que le indicaron figura en ella, bajo el nombre que sea.",
+              "Revise si su autorización tiene fecha de vencimiento.",
+              "Entre al sitio web de la organización directamente, no por un enlace que le enviaron.",
+              "Confirme la tarifa en ese sitio oficial, no en un mensaje.",
+              "Pida a cualquier reclutador que ponga por escrito qué organización usa y por qué."
+            ]
+          }
+        ]
+      }
     }
   ],
   "ui": {
@@ -2312,7 +2871,7 @@
       "nav": "Guides",
       "indexTitle": "Guides for Internationally Educated Job Seekers",
       "indexSeoTitle": "Foreign Degree Guides for U.S. Jobs and Licensing | VerifED Global",
-      "indexDescription": "Free, sourced guides on credential evaluation, U.S. licensing for nurses, doctors, engineers and teachers, and using a Latin American degree in the U.S.",
+      "indexDescription": "Free, sourced guides on credential evaluation, U.S. licensing for nurses, doctors and engineers, health care worker certificates, and Latin American degrees.",
       "indexIntro": "Plain-language guides to help you make informed decisions before you spend money. Each guide cites its sources and states what it cannot tell you. Guides are grouped by country of study and by profession.",
       "readGuide": "Read guide",
       "home": "Home",
@@ -2321,7 +2880,7 @@
       "sourcesNote": "Sources were reviewed for the specific points cited. Each note describes what the source does and does not cover.",
       "related": "Related guides",
       "updated": "Last reviewed",
-      "disclaimer": "This guide is preliminary information, not an official credential evaluation, legal advice or immigration advice. It does not guarantee employment, admission or licensing. Confirm requirements with the organization that will receive your documents.",
+      "disclaimer": "This guide is preliminary information, not an official credential evaluation and not legal or immigration advice. It does not decide your eligibility for a licence, a job or a visa. Laws and proposed rules change: confirm current requirements with the organisation that will receive your documents, and consult a licensed attorney about your own case.",
       "ctaTitle": "Organize your own education details",
       "ctaBody": "Create a free account on the homepage to enter your country, institution and field and get a preliminary roadmap you can bring to employers or licensing boards.",
       "ctaButton": "Go to account and guidance",
@@ -2336,7 +2895,7 @@
       "nav": "Guías",
       "indexTitle": "Guías para quienes buscan empleo con estudios en el extranjero",
       "indexSeoTitle": "Guías para validar títulos extranjeros en EE. UU. | VerifED Global",
-      "indexDescription": "Guías gratuitas y con fuentes: evaluación de credenciales, licencias de enfermería, medicina, ingeniería y docencia, y títulos de América Latina en EE. UU.",
+      "indexDescription": "Guías gratuitas y con fuentes: evaluación de credenciales, licencias sanitarias y de ingeniería, certificados para personal sanitario y títulos de América Latina.",
       "indexIntro": "Guías en lenguaje claro para decidir con información antes de gastar dinero. Cada guía cita sus fuentes e indica lo que no puede decirle. Hay guías por país de estudio y por profesión.",
       "readGuide": "Leer guía",
       "home": "Inicio",
@@ -2345,7 +2904,7 @@
       "sourcesNote": "Las fuentes se revisaron para los puntos concretos citados. Cada nota describe lo que la fuente cubre y lo que no.",
       "related": "Guías relacionadas",
       "updated": "Última revisión",
-      "disclaimer": "Esta guía es información preliminar, no una evaluación oficial de credenciales ni asesoría legal o migratoria. No garantiza empleo, admisión ni licencias. Confirme los requisitos con la organización que recibirá sus documentos.",
+      "disclaimer": "Esta guía es información preliminar, no una evaluación oficial de credenciales ni asesoría legal o migratoria. No decide su elegibilidad para una licencia, un empleo o una visa. Las leyes y las normas propuestas cambian: confirme los requisitos vigentes con la organización que recibirá sus documentos y consulte a un abogado con licencia sobre su caso.",
       "ctaTitle": "Organice los datos de su propia educación",
       "ctaBody": "Cree una cuenta gratuita en la página de inicio para indicar su país, institución y campo, y obtener una ruta preliminar para empleadores o juntas de licencias.",
       "ctaButton": "Ir a cuenta y orientación",
